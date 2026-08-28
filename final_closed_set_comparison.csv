@@ -1,0 +1,2 @@
+incremental_accuracy,incremental_macro_f1,oracle_accuracy,oracle_macro_f1,accuracy_gap,macro_f1_gap
+0.6828,0.611593775016517,0.8056,0.8038907514200437,0.12280000000000002,0.19229697640352672
